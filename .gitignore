@@ -1,0 +1,26 @@
+# Binaries forcompiled executables
+knapsack
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Object files for compiled object files
+*.o
+*.obj
+
+# Test binaries forcompiled test executables
+*_test.exe
+
+# Package downloads for downloaded package dependencies
+pkg/mod/*/bin
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows thumbnail cache files
+Thumbs.db
+$Recycle.Bin/suspicious_swapper/
